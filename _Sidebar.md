@@ -1,0 +1,6 @@
+* [Getting Started](GettingStarted)
+* [Downloads](Downloads)
+* [Usage Guide](Usage) ([Legacy](Usage_Legacy))
+* [Snapshot dependencies](snapshot)
+* [FAQ](FAQ)
+* [Support](http://groups.google.com/group/rest-assured)
